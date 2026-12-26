@@ -1,20 +1,6 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="RWA Complaint and Vendor Coordination Agent" width="100%" />
-
-<br/>
-
-![n8n](https://img.shields.io/badge/n8n-self--hosted-6C151E?style=for-the-badge&labelColor=6C151E&logo=n8n&logoColor=F5DABF)
-![Groq](https://img.shields.io/badge/Groq-llama--3.3--70b-6C151E?style=for-the-badge&labelColor=6C151E)
-![Telegram](https://img.shields.io/badge/Telegram-bot-6C151E?style=for-the-badge&labelColor=6C151E&logo=telegram&logoColor=F5DABF)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-ledger-6C151E?style=for-the-badge&labelColor=6C151E&logo=googlesheets&logoColor=F5DABF)
-![Status](https://img.shields.io/badge/status-built%20%26%20tested%2C%20not%20piloted-6C151E?style=for-the-badge&labelColor=6C151E)
+# RWA Complaint and Vendor Coordination Agent
 
 **An AI agent that runs the complaint desk of an Indian apartment society, with the secretary approving everything that leaves the building.**
-
-[The problem](#the-problem) · [How it works](#how-it-works) · [Workflows](#the-four-workflows) · [Status](#honest-status) · [Engineering notes](#engineering-notes)
-
-</div>
 
 ---
 
@@ -28,10 +14,6 @@ There is no ticket, no record, no owner, and no closure.
 
 Residents message one bot. The agent logs, classifies, drafts and tracks. The secretary stays in control of anything that goes to a vendor or to the whole society.
 
-<div align="center">
-<img src="./assets/telegram-flow.svg" alt="Resident, secretary and ledger views" width="100%" />
-</div>
-
 | Before | After |
 |---|---|
 | Complaint buried in a group chat | Logged as a ticket with ID, flat, category and urgency |
@@ -42,9 +24,7 @@ Residents message one bot. The agent logs, classifies, drafts and tracks. The se
 
 ## How it works
 
-<div align="center">
-<img src="./assets/architecture.svg" alt="System architecture" width="100%" />
-</div>
+`Resident message → AI classifies and drafts → Secretary approves → Vendor or residents → Status logged`
 
 Four workflows on one n8n canvas, one Google Sheet as the system of record.
 
@@ -127,11 +107,3 @@ Real problems hit while building this.
 - [ ] WhatsApp Cloud API for vendor messaging
 - [ ] Resident self-registration
 - [ ] Move off local Docker to always-on hosting
-
----
-
-<div align="center">
-
-Built by **Samhita** · [Edit Theory](https://github.com/Samhita1008)
-
-</div>
